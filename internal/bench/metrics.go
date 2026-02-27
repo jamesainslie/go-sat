@@ -9,7 +9,7 @@ import (
 // Config holds evaluation parameters.
 type Config struct {
 	Threshold       float32
-	Tolerance       int     // character match tolerance
+	Tolerance       int // character match tolerance
 	PrecisionWeight float64
 	RecallWeight    float64
 }

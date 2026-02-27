@@ -130,11 +130,11 @@ func ParseSentences(text string) []Sentence {
 
 // Talk represents a loaded transcript with parsed sentences.
 type Talk struct {
-	ID        string     // filename without extension
-	Source    string     // TED URL
+	ID        string // filename without extension
+	Source    string // TED URL
 	Speaker   string
 	Title     string
-	RawText   string     // body text
+	RawText   string // body text
 	Sentences []Sentence
 }
 
